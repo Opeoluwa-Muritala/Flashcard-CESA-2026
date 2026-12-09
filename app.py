@@ -1,8 +1,3 @@
-import utils.net
-import utils.clients
-import utils.http_session
-import utils.transport
-import utils.session
 import os
 import json
 from flask import Flask, request, jsonify, render_template
@@ -62,4 +57,4 @@ def generate():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
